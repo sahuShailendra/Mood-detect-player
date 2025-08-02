@@ -1,0 +1,26 @@
+.videopage{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1.5rem;
+    background-color: rgb(50, 50, 50);
+    color: white;
+    padding-top: 2.5rem;
+    padding-bottom: 2.5rem;
+}
+
+.video-feed {
+    width: 20rem;
+    aspect-ratio: 16 / 9;
+    border-radius: 10px;
+}
+
+.detect-btn {
+    padding: 0.5rem 1rem;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
